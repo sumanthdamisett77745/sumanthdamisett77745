@@ -21,7 +21,13 @@
 
 ## Currently building
 - A RAG app with measurable answer quality, deployed to Azure through CI/CD
+- 
+## Certifications
+Completion badges from [Claude Academy](https://academy.claude.com) (Anthropic), verified through the public links below.
 
+- [Building effective human-agent teams] (https://academy.claude.com/badges/0f2ffaf9-e99b-40be-bd84-35a1590c56c9)
+- [AI Fluency: Framework and foundations] (https://academy.claude.com/badges/db7fd831-ec24-4855-bd93-f779c0fc7c22)
+- [AI capabilities and limitations] (https://academy.claude.com/badges/308fd137-e08e-4345-ad8f-59228e32689f)
 ## Connect
 - LinkedIn: 
 
