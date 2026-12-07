@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Sumanth 👋
 
-<!--
-**sumanthdamisett77745/sumanthdamisett77745** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Applications architect** focused on modernizing legacy systems into clean, tested, cloud-ready .NET, and on building practical AI features on top of them.
 
-Here are some ideas to get you started:
+## What I work on
+- Mainframe-to-.NET modernization: translating COBOL/JCL batch logic into maintainable C# services
+- ASP.NET Core and Blazor web apps backed by SQL Server
+- AI engineering: retrieval-augmented generation (RAG), agents, and evals
+- Azure, containers, and CI/CD
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech stack
+![C#](https://img.shields.io/badge/C%23-.NET-512BD4?logo=dotnet&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?logo=microsoftsqlserver&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+
+## Featured projects
+- **[Project 1: Document Q&A with citations](https://github.com/sumanthdamisett77745)** - RAG app in ASP.NET Core with an automated eval suite (coming soon)
+- **Project 2** - coming soon
+
+## Currently building
+- A RAG app with measurable answer quality, deployed to Azure through CI/CD
+
+## Connect
+- LinkedIn: 
+
+> All projects here use public or synthetic data. Nothing from my employer is published in this account.
